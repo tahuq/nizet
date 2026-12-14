@@ -1,0 +1,4 @@
+[project]
+name = "nizet"
+version = "0.1.0"
+description = "B64url pad checks for JSON Web Tokens (python, single file, no dependencies)"
